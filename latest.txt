@@ -1,0 +1,9 @@
+version=1.23.0
+r2023=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/ModelGuard-releases/main/v1.23.0/ModelGuard_R2023.dll|e94243435af43f8903e82a55b0fecd3c621fce0632d118ff010efeeddd253efd
+r2024=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/ModelGuard-releases/main/v1.23.0/ModelGuard_R2024.dll|d7b3567a7c7a3cf04cb441e6b978f1e68f6b7c5ab388e42ad147798d2fa07253
+r2025=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/ModelGuard-releases/main/v1.23.0/ModelGuard_R2025.dll|a1d1ba055c99cf05f138f9de506063d0f4a3b61d122906472cfa8104e2aae0b6
+r2026=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/ModelGuard-releases/main/v1.23.0/ModelGuard_R2026.dll|30c50a635a2790991c8b28d0dfcb045934eab1b631405fa57bf3aa2cdee831cd
+r2027=https://raw.githubusercontent.com/ibrahimhassansm-lgtm/ModelGuard-releases/main/v1.23.0/ModelGuard_R2027.dll|e4b98e1500846e59b8c8f14870e20c26603dc669cf5cf02f7d498718387acf79
+note=Renamed to ModelGuard (was Multi Check). The window, ribbon button, installer, reports and update source use the new name. Checks and rules are unchanged.
+note=Your saved results, scans, approvals, settings and Project standards are copied to the new name the first time ModelGuard starts. Nothing is deleted.
+note=Setup switches off the former Multi Check add-in so only one button shows. Installed copies of Multi Check do not update to ModelGuard by themselves; run the ModelGuard setup once.
